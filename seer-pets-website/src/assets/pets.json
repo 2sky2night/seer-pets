@@ -1,6 +1,18 @@
 {
   "pets": [
     {
+      "name": "师澜",
+      "detailUrl": "http://news.4399.com/gonglue/seer/tujian/1017137.htm",
+      "img": "//newsimg.5054399.com/uploads/userup/2612/021K10N111.jpg",
+      "detailId": "37377",
+      "keywords": "S",
+      "id": "4973",
+      "attribute": "自然",
+      "proprietarySkill": "暂无资料",
+      "source": "http://news.4399.com/seer/zenmezhua/202612-02-1017136.html",
+      "raceValue": "暂无资料"
+    },
+    {
       "name": "黄月英",
       "detailUrl": "http://news.4399.com/gonglue/seer/tujian/1016903.htm",
       "img": "//newsimg.5054399.com/uploads/userup/2611/2415420W453.jpg",
@@ -8,9 +20,9 @@
       "keywords": "H",
       "id": "4971",
       "attribute": "暗影",
-      "proprietarySkill": "暂无资料",
+      "proprietarySkill": "洞观玄机变",
       "source": "http://news.4399.com/seer/zenmezhua/202611-24-1016899.html",
-      "raceValue": "暂无资料"
+      "raceValue": "745"
     },
     {
       "name": "托罗阿",
@@ -20,9 +32,9 @@
       "keywords": "T",
       "id": "4970",
       "attribute": "飞行",
-      "proprietarySkill": "暂无资料",
+      "proprietarySkill": "广域风压",
       "source": "http://news.4399.com/seer/zenmezhua/202611-24-1016900.html",
-      "raceValue": "暂无资料"
+      "raceValue": "735"
     },
     {
       "name": "米玲娜",
@@ -42673,5 +42685,5 @@
       "raceValue": "568"
     }
   ],
-  "timestamp": 1796151621401
+  "timestamp": 1796256793108
 }
