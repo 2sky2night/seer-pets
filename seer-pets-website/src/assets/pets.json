@@ -8,9 +8,9 @@
       "keywords": "S",
       "id": "4973",
       "attribute": "自然",
-      "proprietarySkill": "暂无资料",
+      "proprietarySkill": "拉卡伊见证",
       "source": "http://news.4399.com/seer/zenmezhua/202612-02-1017136.html",
-      "raceValue": "暂无资料"
+      "raceValue": "735"
     },
     {
       "name": "黄月英",
@@ -12662,7 +12662,7 @@
     },
     {
       "name": "妮娜",
-      "detailUrl": "http://news.4399.com/gonglue/seer/tujian/892459.htm",
+      "detailUrl": "http://news.4399.com/gonglue/seer/tujian/892456.htm",
       "img": "//newsimg.5054399.com/uploads/userup/1907/03153322N39.jpg",
       "detailId": "5868",
       "keywords": "N",
@@ -42685,5 +42685,5 @@
       "raceValue": "568"
     }
   ],
-  "timestamp": 1796826959410
+  "timestamp": 1796920900926
 }
