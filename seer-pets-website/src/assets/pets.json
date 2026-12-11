@@ -1,6 +1,18 @@
 {
   "pets": [
     {
+      "name": "髓影·多尔西斯",
+      "detailUrl": "http://news.4399.com/gonglue/seer/tujian/1017471.htm",
+      "img": "//newsimg.5054399.com/uploads/userup/2612/111J03934Z.jpg",
+      "detailId": "43903",
+      "keywords": "S",
+      "id": "4974",
+      "attribute": "机械邪灵",
+      "proprietarySkill": "械灵髓影",
+      "source": "http://news.4399.com/seer/zenmezhua/202612-11-1017472.html",
+      "raceValue": "740"
+    },
+    {
       "name": "师澜",
       "detailUrl": "http://news.4399.com/gonglue/seer/tujian/1017137.htm",
       "img": "//newsimg.5054399.com/uploads/userup/2612/021K10N111.jpg",
@@ -12674,7 +12686,7 @@
     },
     {
       "name": "光天使·杰洛恩",
-      "detailUrl": "http://news.4399.com/gonglue/seer/tujian/892458.htm",
+      "detailUrl": "http://news.4399.com/gonglue/seer/tujian/892454.htm",
       "img": "//newsimg.5054399.com/uploads/userup/1907/03153139BX.jpg",
       "detailId": "2863",
       "keywords": "G",
@@ -34766,7 +34778,7 @@
     },
     {
       "name": "树灵精",
-      "detailUrl": "http://news.4399.com/gonglue/seer/tujian/229862.htm",
+      "detailUrl": "http://news.4399.com/gonglue/seer/tujian/229861.htm",
       "img": "//newsimg.5054399.com/uploads/litimg/130111/063ZJ94943.jpg",
       "detailId": "2093",
       "keywords": "S",
@@ -42685,5 +42697,5 @@
       "raceValue": "568"
     }
   ],
-  "timestamp": 1796920900926
+  "timestamp": 1797011736882
 }
