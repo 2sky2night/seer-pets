@@ -1,6 +1,54 @@
 {
   "pets": [
     {
+      "name": "神代·丽莎布布",
+      "detailUrl": "http://news.4399.com/gonglue/seer/tujian/1017561.htm",
+      "img": "//newsimg.5054399.com/uploads/userup/2612/1G200532060.jpg",
+      "detailId": "49380",
+      "keywords": "S",
+      "id": "4978",
+      "attribute": "远古草",
+      "proprietarySkill": "暂无资料",
+      "source": "http://news.4399.com/seer/zenmezhua/202612-17-1017566.html",
+      "raceValue": "暂无资料"
+    },
+    {
+      "name": "神代·鲁斯王",
+      "detailUrl": "http://news.4399.com/gonglue/seer/tujian/1017560.htm",
+      "img": "//newsimg.5054399.com/uploads/userup/2612/1G200011231.jpg",
+      "detailId": "109754",
+      "keywords": "S",
+      "id": "4977",
+      "attribute": "远古水",
+      "proprietarySkill": "暂无资料",
+      "source": "http://news.4399.com/seer/zenmezhua/202612-17-1017565.html",
+      "raceValue": "暂无资料"
+    },
+    {
+      "name": "神代·魔焰猩猩",
+      "detailUrl": "https://news.4399.com/gonglue/seer/tujian/1017559.htm",
+      "img": "//newsimg.5054399.com/uploads/userup/2612/1G15ZH124.jpg",
+      "detailId": "44353",
+      "keywords": "S",
+      "id": "4976",
+      "attribute": "远古火",
+      "proprietarySkill": "暂无资料",
+      "source": "http://news.4399.com/seer/zenmezhua/202612-17-1017564.html",
+      "raceValue": "暂无资料"
+    },
+    {
+      "name": "腐髑·卡德维尔",
+      "detailUrl": "http://news.4399.com/gonglue/seer/tujian/1017558.htm",
+      "img": "//newsimg.5054399.com/uploads/userup/2612/1G15P3U39.jpg",
+      "detailId": "96545",
+      "keywords": "F",
+      "id": "4975",
+      "attribute": "机械战斗",
+      "proprietarySkill": "暂无资料",
+      "source": "http://news.4399.com/seer/zenmezhua/202612-17-1017563.html",
+      "raceValue": "暂无资料"
+    },
+    {
       "name": "髓影·多尔西斯",
       "detailUrl": "http://news.4399.com/gonglue/seer/tujian/1017471.htm",
       "img": "//newsimg.5054399.com/uploads/userup/2612/111J03934Z.jpg",
@@ -42697,5 +42745,5 @@
       "raceValue": "568"
     }
   ],
-  "timestamp": 1797427327459
+  "timestamp": 1797495406266
 }
